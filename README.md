@@ -1,2 +1,2 @@
 # Private-Digital-Diary-with-User-Authentication
-A web-based digital diary system where users can create an account, securely log in, and store their personal thoughts and notes. The application supports adding, editing, and deleting diary entries while maintaining user-specific data.
+A simple web-based diary application where users can register, log in, and write private diary entries. Users can create, view, edit, and delete their notes with date and time tracking. Built using HTML, CSS, and JavaScript.
